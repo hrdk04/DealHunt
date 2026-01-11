@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/product/[id].jsx", "app/(tabs)/wishlist.jsx", "app/(tabs)/index.jsx", "app/auth.jsx", "app/(tabs)/profile.jsx"  ]
 }
